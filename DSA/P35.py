@@ -17,3 +17,8 @@ def num(n):
 num(6)
 """
 
+"""
+Input : Enter the range: 6
+Output : 123456
+"""
+
