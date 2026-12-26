@@ -1,0 +1,27 @@
+# Remove all adjacent Duplicates in String
+
+class Solution(object):
+    def removeDuplicates(self, s):
+        """
+        :type s: str
+        :rtype: str
+        """
+        r=[]
+        for i in s:
+            if r and i==r[-1]:
+                r.pop()
+            else:
+                r.append(i)
+        return "".join(r)
+
+"""
+Example 1:
+Input: s = "abbaca"
+Output: "ca"
+Explanation: 
+For example, in "abbaca" we could remove "bb" since the letters are adjacent and equal, and this is the only possible move.  The result of this move is that the string is "aaca", of which only "aa" is possible, so the final string is "ca".
+
+Example 2:
+Input: s = "azxxzy"
+Output: "ay"
+"""
