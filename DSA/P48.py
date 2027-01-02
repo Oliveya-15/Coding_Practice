@@ -15,7 +15,7 @@ class MyStack(object):
         self.t.append(x)
 
         while self.q:
-            self.t.append(self.q.pop())
+            self.t.append(self.q.pop(0))
         
         self.q=self.t
         self.t=[]
